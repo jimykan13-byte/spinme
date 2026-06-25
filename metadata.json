@@ -1,0 +1,6 @@
+{
+  "name": "Spin The Wheel",
+  "description": "A fully responsive, highly customizable modern Spin the Wheel web application. Configure options, weights, colors, aesthetics, and sound effects to create engaging lotteries, decisions, and outcomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
